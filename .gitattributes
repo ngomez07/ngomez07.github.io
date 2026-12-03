@@ -1,0 +1,11 @@
+# Texto siempre con saltos de línea LF (evita los avisos LF/CRLF en Windows)
+* text=auto eol=lf
+
+# Archivos binarios: Git no los toca
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.webp binary
+*.gif binary
+*.mp4 binary
+*.mov binary
