@@ -9,11 +9,11 @@
 
 ## Flujo para mantenerlo vivo
 1. Me cuentas un proyecto o una novedad.
-2. Lo registro completo en Notion (CareerOS — Perfil Maestro).
+2. Lo registro completo en mi registro privado de perfil.
 3. Decidimos qué parte es pública.
 4. Actualizo `js/proyectos.js` y, si aplica, el CV Maestro.
 5. Tú publicas con GitHub Desktop (Commit → Push).
 
-## Pendiente antes de publicar
-- Después del 23-oct-2026: actualizar Sala Nido con la apertura y fotos con público.
+## Antes de publicar
 - Publicar con GitHub Pages siempre con git (el `.gitignore` no protege si se sube arrastrando la carpeta).
+- Antes de cada push, abrir `index.html` y revisar en español e inglés lo que cambió.
