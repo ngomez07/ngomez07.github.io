@@ -19,8 +19,8 @@ const TRAYECTORIA = [
     cargo: { es: "Docente de Cátedra, Facultad de Interacción Digital", en: "Adjunct Lecturer, Faculty of Digital Interaction" },
     lugar: "Tecnológico de Artes Débora Arango · Envigado",
     resumen: {
-      es: "Seis periodos académicos de docencia (2.984 horas certificadas) en programación y proyectos. Participé en el diseño curricular de un programa aprobado por el Ministerio de Educación, lideré con estudiantes proyectos de investigación-creación para la exposición inmersiva Débora Transtemporal y desarrollé el videojuego Notas & Colores.",
-      en: "Six academic terms of teaching (2,984 certified hours) in programming and project courses. I took part in the curriculum design of a program approved by Colombia's Ministry of Education, led research-creation projects with students for the Débora Transtemporal immersive exhibition, and developed the Notas & Colores game.",
+      es: "Seis contratos de docencia por hora cátedra (2.984 horas certificadas) en programación y proyectos. Participé en el diseño curricular de un programa aprobado por el Ministerio de Educación, lideré con estudiantes proyectos de investigación-creación para la exposición inmersiva Débora Transtemporal y desarrollé el videojuego Notas & Colores. Lideré la tecnología de la Expo PPI 2025; Débora Íntima se exhibió en el Festival de la Imagen (Manizales, 2026).",
+      en: "Six hourly adjunct teaching contracts (2,984 certified hours) in programming and project courses. I took part in the curriculum design of a program approved by Colombia's Ministry of Education, led research-creation projects with students for the Débora Transtemporal immersive exhibition, and developed the Notas & Colores game. I led the technology for the 2025 PPI Expo; Débora Íntima was exhibited at the Festival de la Imagen (Manizales, 2026).",
     },
   },
   {
