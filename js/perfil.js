@@ -10,8 +10,8 @@ const TRAYECTORIA = [
     cargo: { es: "Líder Desarrollador Interactivo → Profesional Desarrollador Sr → Coordinador de Artes y Tecnología Jr", en: "Lead Interactive Developer → Senior Developer → Junior Arts & Technology Coordinator" },
     lugar: "Parque Explora · Medellín",
     resumen: {
-      es: "Líder técnico de la Sala Nido del Centro Cultural Rainieri y diseño en equipo de la arquitectura tecnológica del Museo del Visitante del Canal de Panamá.",
-      en: "Technical lead for the Sala Nido at the Rainieri Cultural Center and team design of the technology architecture for the Panama Canal Visitor Museum.",
+      es: "Líder técnico de la Sala Nido del Centro Cultural Rainieri y diseño en equipo de la arquitectura tecnológica del Museo del Visitante del Canal de Panamá. Desarrollé yo solo, desde cero, una app de realidad aumentada para el Centro Cultural Rainieri, participé en su fase de ideación (viabilidad técnica y arquitecturas preliminares) y entregué el rider técnico completo y la estimación presupuestal con la que se definió el precio de la fase de producción y montaje.",
+      en: "Technical lead for the Sala Nido at the Rainieri Cultural Center and team design of the technology architecture for the Panama Canal Visitor Museum. I built an augmented-reality app on my own, from scratch, for the Rainieri Cultural Center, took part in its ideation phase (technical feasibility and preliminary architectures), and delivered the full technical rider and the budget estimate used to price the production and installation phase.",
     },
   },
   {
@@ -71,12 +71,13 @@ const FORMACION = {
     { nombre: { es: "Diplomado en Docencia Universitaria con Énfasis en Creatividad para la Innovación (120 h)", en: "Diploma in University Teaching with Emphasis on Creativity for Innovation (120 h)" }, lugar: "Tecnológico de Artes Débora Arango", fecha: "2024" },
     { nombre: { es: "Diplomado en Desarrollo de Aplicaciones Web", en: "Diploma in Web Application Development" }, lugar: "Universidad Nacional de Colombia", fecha: "2022" },
     { nombre: { es: "Data Science for All", en: "Data Science for All" }, lugar: "Correlation One", fecha: "2022" },
+    { nombre: { es: "Curso Profesional de Scrum (12 h)", en: "Professional Scrum Course (12 h)" }, lugar: "Platzi", fecha: "2023" },
     { nombre: { es: "Machine Learning e IA: Hugging Face, Transfer Learning, Estadística Inferencial", en: "Machine Learning & AI: Hugging Face, Transfer Learning, Inferential Statistics" }, lugar: "Platzi", fecha: "2023 – 2025" },
     { nombre: { es: "Desarrollo Interactivo: Unity Scripting y Unity UI", en: "Interactive Development: Unity Scripting and Unity UI" }, lugar: "Platzi", fecha: "2024 – 2025" },
   ],
   idiomas: [
     { nombre: { es: "Español", en: "Spanish" }, nivel: { es: "Nativo", en: "Native" }, valor: 100 },
-    { nombre: { es: "Inglés", en: "English" }, nivel: { es: "B2 (Linguaskill, Cambridge)", en: "B2 (Linguaskill, Cambridge)" }, valor: 70 },
+    { nombre: { es: "Inglés", en: "English" }, nivel: { es: "Competencia profesional", en: "Professional working proficiency" }, valor: 70 },
     { nombre: { es: "Alemán", en: "German" }, nivel: { es: "Básico", en: "Basic" }, valor: 25 },
   ],
 };
