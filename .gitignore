@@ -45,3 +45,8 @@ CLAUDE.md
 AGENTS.md
 claude_portafolio_estado.md
 docs/
+
+# Herramientas locales de formato y calidad (no se publican)
+package.json
+package-lock.json
+node_modules/

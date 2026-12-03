@@ -1,0 +1,8 @@
+# Material y documentos que no se formatean
+assets/
+docs/
+node_modules/
+package-lock.json
+
+# HTML: los espacios entre <span> del titular y el alto fijo del mosaico son delicados
+index.html
