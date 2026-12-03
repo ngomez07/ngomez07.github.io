@@ -29,14 +29,14 @@ const PROYECTOS = [
     meta: { es: "Parque Explora · Punta Cana, República Dominicana", en: "Parque Explora · Punta Cana, Dominican Republic" },
     titulo: { es: "Sala Nido — Centro Cultural Rainieri", en: "Sala Nido — Rainieri Cultural Center" },
     descripcion: {
-      es: "Líder técnico de 22 experiencias interactivas en 8 zonas, diseñadas con el equipo de Parque Explora. Integré el trabajo de 4 proveedores sobre 30 computadores y 11 proyectores, diseñé la arquitectura de automatización de la sala, programé su gestión remota por red con Bitfocus Companion y lideré 3 meses de montaje, pruebas y puesta en marcha en sitio. Antes de instalar, hicimos pruebas de usuario de cada experiencia con equipos alquilados.",
-      en: "Technical lead for 22 interactive experiences across 8 zones, designed with the Parque Explora team. I integrated the work of 4 vendors on 30 computers and 11 projectors, designed the room's automation architecture, programmed its remote network management with Bitfocus Companion, and led 3 months of on-site installation, testing and commissioning. Before installing, we user-tested every experience on rented equipment.",
+      es: "Líder técnico de 22 experiencias interactivas en 8 zonas, diseñadas con el equipo de Parque Explora. Integré el trabajo de 4 proveedores, diseñé la arquitectura de automatización de la sala, programé su gestión remota por red con Bitfocus Companion y lideré 3 meses de montaje, pruebas y puesta en marcha en sitio. Antes de instalar, hicimos pruebas de usuario de cada experiencia con equipos alquilados.",
+      en: "Technical lead for 22 interactive experiences across 8 zones, designed with the Parque Explora team. I integrated the work of 4 vendors, designed the room's automation architecture, programmed its remote network management with Bitfocus Companion, and led 3 months of on-site installation, testing and commissioning. Before installing, we user-tested every experience on rented equipment.",
     },
     resultado: {
       es: "Abierta al público desde el 23 de octubre de 2026.",
       en: "Open to the public since October 23, 2026.",
     },
-    etiquetas: ["Technical Lead", "Vendor Integration", "Unity", "Bitfocus Companion", "VXT", "DMX"],
+    etiquetas: ["Technical Lead", "Vendor Integration", "Bitfocus Companion", "VXT"],
     galeria: [
       { src: "assets/images/sala-nido/sala-nido-recorrido.mp4",
         es: "Video — recorrido por la Sala Nido funcionando: Llegar, el interior de Nido con sus proyecciones, Descubrir, pantallas interactivas y Celebrar.",
