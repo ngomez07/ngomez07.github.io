@@ -42,3 +42,4 @@ assets/images/**/WhatsApp*
 # Configuración y contexto de Claude Code (solo local)
 .claude/
 CLAUDE.md
+claude_portafolio_estado.md

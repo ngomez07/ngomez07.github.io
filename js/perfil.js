@@ -42,17 +42,17 @@ const TRAYECTORIA = [
     },
   },
   {
-    fechas: "2018 – 2019",
-    cargo: { es: "Estudiante investigador — Grupo de investigación", en: "Student researcher — Research group" },
+    fechas: "2018",
+    cargo: { es: "Investigador de pregrado — Grupo de investigación", en: "Undergraduate Researcher — Research group" },
     lugar: "Universidad de los Andes",
     resumen: {
-      es: "Simulación de impactos balísticos y dispositivos de asistencia para personas con discapacidad visual.",
-      en: "Ballistic impact simulation and assistive devices for people with visual impairments.",
+      es: "Compuesto sintético que imita la rigidez del tejido humano ante trauma balístico (tesis de grado) y pruebas de usuario de un modelo de reconocimiento de billetes para personas con discapacidad visual.",
+      en: "A synthetic composite that mimics human tissue stiffness under ballistic trauma (undergraduate thesis) and user testing of a banknote-recognition model for people with visual impairments.",
     },
   },
   {
     fechas: "2015 – 2016",
-    cargo: { es: "Estudiante investigador — Grupo de investigación", en: "Student researcher — Research group" },
+    cargo: { es: "Investigador de pregrado — Grupo de investigación", en: "Undergraduate Researcher — Research group" },
     lugar: "Universidad de la Sabana",
     resumen: {
       es: "Diseño de una prótesis transfemoral con control basado en análisis dinámico inverso.",

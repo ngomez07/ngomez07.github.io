@@ -9,7 +9,7 @@
 
 ## Flujo para mantenerlo vivo
 1. Me cuentas un proyecto o una novedad.
-2. Lo registro completo en Notion (CareerOS → Notas de Perfil → Datos verificados).
+2. Lo registro completo en Notion (CareerOS — Perfil Maestro).
 3. Decidimos qué parte es pública.
 4. Actualizo `js/proyectos.js` y, si aplica, el CV Maestro.
 5. Tú publicas con GitHub Desktop (Commit → Push).
