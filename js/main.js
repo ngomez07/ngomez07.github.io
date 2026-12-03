@@ -6,8 +6,9 @@
 let lang = "es";
 
 // ----- Utilidades -----
-const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const tx = (obj) => (obj ? (obj[lang] || obj.es || "") : "");
+const esc = (s) =>
+  String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const tx = (obj) => (obj ? obj[lang] || obj.es || "" : "");
 const isVideo = (src) => /\.mp4$/i.test(src);
 
 // ----- Tarjetas de proyectos (desde js/proyectos.js) -----
@@ -37,30 +38,43 @@ function renderProjects() {
 
 // ----- Trayectoria y formación (desde js/perfil.js) -----
 function renderPerfil() {
-  document.getElementById("timeline").innerHTML = TRAYECTORIA.map((r) => `
+  document.getElementById("timeline").innerHTML = TRAYECTORIA.map(
+    (r) => `
     <li><span class="t-date">${esc(r.fechas)}</span>
       <div><strong>${esc(tx(r.cargo))}</strong><span>${esc(r.lugar)}</span>
-      <p class="t-sum">${esc(tx(r.resumen))}</p></div></li>`).join("");
+      <p class="t-sum">${esc(tx(r.resumen))}</p></div></li>`,
+  ).join("");
   const item = (x) => `<li><strong>${esc(tx(x.nombre))}</strong><span>${esc(x.lugar)} · ${esc(x.fecha)}</span></li>`;
   document.getElementById("f-titulos").innerHTML = FORMACION.titulos.map(item).join("");
   document.getElementById("f-cursos").innerHTML = FORMACION.cursos.map(item).join("");
-  document.getElementById("f-idiomas").innerHTML = FORMACION.idiomas.map((x) => `
+  document.getElementById("f-idiomas").innerHTML = FORMACION.idiomas
+    .map(
+      (x) => `
     <li><div class="lang-row"><strong>${esc(tx(x.nombre))}</strong><span>${esc(tx(x.nivel))}</span></div>
-      <div class="lang-bar"><i style="width:${+x.valor}%"></i></div></li>`).join("");
+      <div class="lang-bar"><i style="width:${+x.valor}%"></i></div></li>`,
+    )
+    .join("");
 }
 
 // ----- Idioma ES / EN -----
 const nodes = document.querySelectorAll("[data-i18n]");
 const ES = {};
-nodes.forEach((n) => { ES[n.dataset.i18n] = n.textContent; }); // el español se toma del HTML
+nodes.forEach((n) => {
+  ES[n.dataset.i18n] = n.textContent;
+}); // el español se toma del HTML
 
 function setLang(l) {
   lang = l;
   const dict = l === "en" ? EN : ES;
-  nodes.forEach((n) => { const t = dict[n.dataset.i18n]; if (t) n.textContent = t; });
+  nodes.forEach((n) => {
+    const t = dict[n.dataset.i18n];
+    if (t) n.textContent = t;
+  });
   document.documentElement.lang = l;
   document.getElementById("langToggle").textContent = l === "en" ? "ES" : "EN";
-  try { localStorage.setItem("lang", l); } catch (e) {}
+  try {
+    localStorage.setItem("lang", l);
+  } catch (e) {}
   if (rotEl) rotEl.textContent = ROTATOR[l][rotI % ROTATOR[l].length];
   renderProjects();
   renderPerfil();
@@ -87,7 +101,8 @@ const lb = document.getElementById("lightbox");
 const lbImg = lb.querySelector("img");
 const lbVid = lb.querySelector("video");
 const lbCount = lb.querySelector(".lb-count");
-let gallery = [], idx = 0;
+let gallery = [],
+  idx = 0;
 
 function show(i) {
   idx = (i + gallery.length) % gallery.length;
@@ -109,7 +124,10 @@ function show(i) {
   lbCount.textContent = cap ? (n ? `${n} · ${cap}` : cap) : n;
   lb.querySelector(".lb-prev").hidden = lb.querySelector(".lb-next").hidden = gallery.length < 2;
 }
-function closeLb() { lb.hidden = true; lbVid.pause(); }
+function closeLb() {
+  lb.hidden = true;
+  lbVid.pause();
+}
 
 document.getElementById("grid").addEventListener("click", (e) => {
   const fig = e.target.closest("[data-project]");
@@ -119,9 +137,17 @@ document.getElementById("grid").addEventListener("click", (e) => {
   lb.hidden = false;
 });
 lb.querySelector(".lb-close").onclick = closeLb;
-lb.querySelector(".lb-prev").onclick = (e) => { e.stopPropagation(); show(idx - 1); };
-lb.querySelector(".lb-next").onclick = (e) => { e.stopPropagation(); show(idx + 1); };
-lb.addEventListener("click", (e) => { if (e.target === lb) closeLb(); });
+lb.querySelector(".lb-prev").onclick = (e) => {
+  e.stopPropagation();
+  show(idx - 1);
+};
+lb.querySelector(".lb-next").onclick = (e) => {
+  e.stopPropagation();
+  show(idx + 1);
+};
+lb.addEventListener("click", (e) => {
+  if (e.target === lb) closeLb();
+});
 document.addEventListener("keydown", (e) => {
   if (lb.hidden) return;
   if (e.key === "Escape") closeLb();
@@ -149,5 +175,9 @@ document.getElementById("langToggle").addEventListener("click", () => setLang(la
 document.getElementById("year").textContent = new Date().getFullYear();
 
 let saved = new URLSearchParams(location.search).get("lang");
-if (!saved) { try { saved = localStorage.getItem("lang"); } catch (e) {} }
+if (!saved) {
+  try {
+    saved = localStorage.getItem("lang");
+  } catch (e) {}
+}
 setLang(saved === "en" ? "en" : "es");
