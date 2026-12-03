@@ -74,7 +74,9 @@ function setLang(l) {
   document.getElementById("langToggle").textContent = l === "en" ? "ES" : "EN";
   try {
     localStorage.setItem("lang", l);
-  } catch (e) {}
+  } catch {
+    // sin almacenamiento (navegación privada o bloqueado): el idioma no se recuerda
+  }
   if (rotEl) rotEl.textContent = ROTATOR[l][rotI % ROTATOR[l].length];
   renderProjects();
   renderPerfil();
@@ -178,6 +180,8 @@ let saved = new URLSearchParams(location.search).get("lang");
 if (!saved) {
   try {
     saved = localStorage.getItem("lang");
-  } catch (e) {}
+  } catch {
+    // sin almacenamiento: se usa el idioma por defecto
+  }
 }
 setLang(saved === "en" ? "en" : "es");
